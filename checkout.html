@@ -202,7 +202,20 @@
       </div>
     </nav>
     <div class="container">
+      <!-- Plantilla 3 (Breadcrumbs): ruta de navegación del proceso de compra -->
+      <nav aria-label="breadcrumb" class="mt-4">
+        <ol class="breadcrumb breadcrumb-chevron p-3 bg-body-tertiary rounded-3">
+          <li class="breadcrumb-item">
+            <a class="link-body-emphasis" href="index.html">Inicio</a>
+          </li>
+          <li class="breadcrumb-item">
+            <a class="link-body-emphasis" href="index.html#catalogo-witcher">Libros</a>
+          </li>
+          <li class="breadcrumb-item active" aria-current="page">Carrito y envío</li>
+        </ol>
+      </nav>
       <main>
+        <!-- Plantilla 1 (Checkout): cabecera y formulario de compra -->
         <div class="py-5 text-center">
           <img
             class="d-block mx-auto mb-4 logo-marca"
@@ -222,6 +235,7 @@
               <span class="text-primary">Tu carrito</span>
               <span class="badge bg-primary rounded-pill">3</span>
             </h4>
+            <!-- Plantilla 2 (List group): resumen de los libros del carrito -->
             <ul class="list-group mb-3">
               <li class="list-group-item d-flex justify-content-between lh-sm">
                 <div>

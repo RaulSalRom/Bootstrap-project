@@ -275,7 +275,7 @@
         ></path>
       </symbol>
     </svg>
-    <!-- Cabecera del panel de administración y facturas -->
+    <!-- Plantilla 1 (Dashboard): cabecera, menú lateral y tabla de facturas -->
     <header
       class="navbar sticky-top bg-dark flex-md-nowrap p-0 shadow"
       data-bs-theme="dark"
@@ -457,6 +457,15 @@
                 </svg>
                 Esta semana
               </button>
+              <!-- Botón que abre el detalle de una factura -->
+              <button
+                type="button"
+                class="btn btn-sm btn-outline-secondary ms-2"
+                data-bs-toggle="modal"
+                data-bs-target="#detalleFactura"
+              >
+                Ver detalle
+              </button>
             </div>
           </div>
           <canvas
@@ -465,6 +474,7 @@
             width="900"
             height="380"
           ></canvas>
+          <!-- Plantilla 2 (Badges): etiquetas de color para el estado de envío -->
           <h2 id="tabla-facturas">Últimas facturas</h2>
           <div class="table-responsive small">
             <table class="table table-striped table-sm tabla-facturas">
@@ -482,46 +492,85 @@
                   <td>FAC-1001</td>
                   <td>El último deseo</td>
                   <td>Yennefer de Vengerberg</td>
-                  <td>Entregado</td>
+                  <td><span class="badge rounded-pill text-bg-success">Entregado</span></td>
                   <td>19,95 €</td>
                 </tr>
                 <tr>
                   <td>FAC-1002</td>
                   <td>The Witcher: Juego de rol</td>
                   <td>Jaskier de Lettenhove</td>
-                  <td>En tránsito</td>
+                  <td><span class="badge rounded-pill text-bg-primary">En tránsito</span></td>
                   <td>39,95 €</td>
                 </tr>
                 <tr>
                   <td>FAC-1003</td>
                   <td>El confín del mundo</td>
                   <td>Ciri de Cintra</td>
-                  <td>Entregado</td>
+                  <td><span class="badge rounded-pill text-bg-success">Entregado</span></td>
                   <td>16,50 €</td>
                 </tr>
                 <tr>
                   <td>FAC-1004</td>
                   <td>Recuerdos evanescentes</td>
                   <td>Triss Merigold</td>
-                  <td>Preparando envío</td>
+                  <td><span class="badge rounded-pill text-bg-warning">Preparando envío</span></td>
                   <td>17,95 €</td>
                 </tr>
                 <tr>
                   <td>FAC-1005</td>
                   <td>La casa de las vidrieras</td>
                   <td>Vesemir de Kaer Morhen</td>
-                  <td>Entregado</td>
+                  <td><span class="badge rounded-pill text-bg-success">Entregado</span></td>
                   <td>18,50 €</td>
                 </tr>
                 <tr>
                   <td>FAC-1006</td>
                   <td>El brujo</td>
                   <td>Lambert</td>
-                  <td>Entregado</td>
+                  <td><span class="badge rounded-pill text-bg-success">Entregado</span></td>
                   <td>16,95 €</td>
                 </tr>
               </tbody>
             </table>
+          </div>
+          <!-- Plantilla 3 (Modals): detalle de la última factura -->
+          <div
+            class="modal fade"
+            tabindex="-1"
+            aria-labelledby="detalleFacturaLabel"
+            aria-hidden="true"
+            id="detalleFactura"
+          >
+            <div class="modal-dialog">
+              <div class="modal-content rounded-4 shadow">
+                <div class="modal-header border-bottom-0">
+                  <h1 class="modal-title fs-5" id="detalleFacturaLabel">
+                    Factura FAC-1001
+                  </h1>
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Cerrar"
+                  ></button>
+                </div>
+                <div class="modal-body py-0">
+                  <p class="mb-1">El último deseo · Yennefer de Vengerberg</p>
+                  <p class="text-body-secondary mb-0">Entregado · 19,95 €</p>
+                </div>
+                <div
+                  class="modal-footer flex-column align-items-stretch w-100 gap-2 pb-3 border-top-0"
+                >
+                  <button
+                    type="button"
+                    class="btn btn-lg btn-primary"
+                    data-bs-dismiss="modal"
+                  >
+                    Cerrar
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
         </main>
       </div>

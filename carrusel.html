@@ -236,7 +236,7 @@
       </nav>
     </header>
     <main>
-      <!-- Carrusel principal con las 4 imágenes de alta resolución -->
+      <!-- Plantilla 1 (Carousel): carrusel principal con las 4 imágenes del catálogo -->
       <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
         <div class="carousel-indicators">
           <button
@@ -447,6 +447,140 @@
         </div>
         <hr class="featurette-divider" />
       </div>
+      <!-- Plantilla 2 (Album): galería de portadas en tarjetas -->
+      <section class="album py-5 bg-body-tertiary">
+        <div class="container">
+          <h2 class="text-center mb-4 titulo-witcher">Catálogo destacado</h2>
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card shadow-sm">
+                <img
+                  src="img/portada-ultimo-deseo.webp"
+                  class="portada-libro card-img-top mx-auto mt-3"
+                  alt="Portada de El último deseo"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Los relatos que presentan a Geralt de Rivia y al Lobo Blanco.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <a class="btn btn-sm btn-outline-secondary" href="checkout.html">Comprar</a>
+                      <a class="btn btn-sm btn-outline-secondary" href="index.html#catalogo-witcher">Ver</a>
+                    </div>
+                    <small class="text-body-secondary">19,95 €</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img
+                  src="img/portada-confin-del-mundo.jpg"
+                  class="portada-libro card-img-top mx-auto mt-3"
+                  alt="Portada de El confín del mundo"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Primer volumen de los cómics del Continente publicados por Norma.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <a class="btn btn-sm btn-outline-secondary" href="checkout.html">Comprar</a>
+                      <a class="btn btn-sm btn-outline-secondary" href="index.html#catalogo-witcher">Ver</a>
+                    </div>
+                    <small class="text-body-secondary">16,50 €</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card shadow-sm">
+                <img
+                  src="img/portada-juego-rol.jpg"
+                  class="portada-libro card-img-top mx-auto mt-3"
+                  alt="Portada del juego de rol"
+                />
+                <div class="card-body">
+                  <p class="card-text">
+                    Manual completo para crear partidas de rol en los Reinos del Norte.
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div class="btn-group">
+                      <a class="btn btn-sm btn-outline-secondary" href="checkout.html">Comprar</a>
+                      <a class="btn btn-sm btn-outline-secondary" href="index.html#catalogo-witcher">Ver</a>
+                    </div>
+                    <small class="text-body-secondary">39,95 €</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Plantilla 3 (Pricing): modalidades de envío de la tienda -->
+      <section class="container py-5">
+        <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+          <h2 class="display-6 fw-normal text-body-emphasis titulo-witcher">
+            Envíos
+          </h2>
+          <p class="fs-5 text-body-secondary">
+            Elige cómo quieres recibir tus libros antes de confirmar el pedido.
+          </p>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h3 class="my-0 fw-normal">Normal</h3>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title pricing-card-title">Gratis</h4>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Entrega en 5 días</li>
+                  <li>Seguimiento por correo</li>
+                  <li>Factura descargable</li>
+                </ul>
+                <a class="w-100 btn btn-lg btn-outline-primary" href="checkout.html">Elegir</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+              <div class="card-header py-3 text-bg-primary border-primary">
+                <h3 class="my-0 fw-normal">Express</h3>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title pricing-card-title">
+                  4,95 €<small class="text-body-secondary fw-light"> / pedido</small>
+                </h4>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>Entrega en 24 horas</li>
+                  <li>Seguimiento en tiempo real</li>
+                  <li>Factura descargable</li>
+                </ul>
+                <a class="w-100 btn btn-lg btn-primary" href="checkout.html">Elegir</a>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+              <div class="card-header py-3">
+                <h3 class="my-0 fw-normal">Recogida</h3>
+              </div>
+              <div class="card-body">
+                <h4 class="card-title pricing-card-title">Gratis</h4>
+                <ul class="list-unstyled mt-3 mb-4">
+                  <li>En tienda en 48 horas</li>
+                  <li>Aviso al disponible</li>
+                  <li>Factura descargable</li>
+                </ul>
+                <a class="w-100 btn btn-lg btn-outline-primary" href="checkout.html">Elegir</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <!-- Pie de página -->
       <footer class="container">
         <p class="float-end"><a href="#">Volver arriba</a></p>
