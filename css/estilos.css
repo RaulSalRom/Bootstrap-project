@@ -74,6 +74,24 @@ body {
   filter: brightness(0.75);
 }
 
+/* Altura y posición de textos del carrusel integrado en index.html */
+#myCarousel .carousel-item {
+  height: 32rem;
+}
+
+#myCarousel .carousel-caption {
+  bottom: 3rem;
+  z-index: 10;
+  /* Letras blancas con borde negro de 2px por fuera del relleno */
+  color: #fff;
+  -webkit-text-stroke: 2px #000;
+  paint-order: stroke fill;
+}
+
+#myCarousel .carousel-caption .btn {
+  -webkit-text-stroke: 0;
+}
+
 /* --- 4. Propiedades de tablas (aplicadas en dashboard.html) --- */
 .tabla-facturas {
   /* Colapso de bordes y alineación vertical de celdas */
