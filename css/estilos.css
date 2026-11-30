@@ -1,0 +1,97 @@
+/* ==========================================================================
+   Hoja de estilos personalizada — Librería The Witcher (DIWEB)
+   Cubre: selectores, contenedores, texto, imágenes y tablas.
+   ========================================================================== */
+
+/* --- 1. Selectores de etiqueta y clase: tipografía y texto --- */
+body {
+  /* Propiedades de texto: familia tipográfica legible y espaciado entre líneas */
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.titulo-witcher {
+  /* Propiedades de texto: transformación, espaciado de letras y sombra sutil */
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* --- 2. Selector por identificador y descendiente: contenedores --- */
+#catalogo-witcher {
+  /* Propiedades de contenedores: ancho máximo y relleno interior */
+  max-width: 1200px;
+  padding: 1rem;
+}
+
+#catalogo-witcher .caja-libro {
+  /* Propiedades de contenedores: borde sutil, esquinas redondeadas y sombra */
+  border: 1px solid rgba(140, 110, 60, 0.3);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.25rem rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Pseudoclase :hover para interactividad mínima */
+#catalogo-witcher .caja-libro:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.2);
+}
+
+/* --- 3. Propiedades de imágenes --- */
+.logo-marca {
+  /* Ajuste proporcional del logotipo en barra de navegación y cabecera */
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.portada-libro {
+  /* Propiedades de imágenes: recorte uniforme, bordes redondeados y sombra */
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.35);
+}
+
+.portada-cuadrada {
+  /* Variación para las tarjetas circulares y destacadas del carrusel */
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid rgba(140, 110, 60, 0.5);
+}
+
+.imagen-carrusel {
+  /* Imagen panorámica del carrusel: cubre el ancho sin deformarse */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(0.75);
+}
+
+/* --- 4. Propiedades de tablas (aplicadas en dashboard.html) --- */
+.tabla-facturas {
+  /* Colapso de bordes y alineación vertical de celdas */
+  border-collapse: collapse;
+  width: 100%;
+  vertical-align: middle;
+}
+
+.tabla-facturas thead th {
+  /* Cabecera destacada con borde inferior marcado y texto en mayúsculas */
+  border-bottom: 2px solid rgba(140, 110, 60, 0.6);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  padding: 0.75rem;
+}
+
+.tabla-facturas tbody td {
+  /* Relleno uniforme en las filas de facturas */
+  padding: 0.65rem 0.75rem;
+}

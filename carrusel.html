@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="en" data-bs-theme="auto">
+<html lang="es" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="" />
+    <meta name="description" content="Catálogo de libros de The Witcher" />
     <meta
       name="author"
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.18.2" />
-    <title>Carousel Template · Bootstrap v5.3</title>
-    <link
-      rel="canonical"
-      href="https://getbootstrap.com/docs/5.3/examples/carousel/"
-    />
+    <title>Librería The Witcher · Catálogo</title>
     <script src="color-modes.js"></script>
     <link href="bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="carousel.css" rel="stylesheet" />
+    <!-- Hoja de estilos personalizada para la rúbrica de DIWEB -->
+    <link href="css/estilos.css" rel="stylesheet" />
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -189,10 +187,13 @@
         </li>
       </ul>
     </div>
+    <!-- Barra de navegación fija superior -->
     <header data-bs-theme="dark">
       <nav class="navbar navbar-expand-md fixed-top bg-dark">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">Carousel</a>
+          <a class="navbar-brand" href="index.html">
+            <img src="img/logo-witcher.png" alt="Logo The Witcher" class="logo-marca" />
+          </a>
           <button
             class="navbar-toggler"
             type="button"
@@ -200,29 +201,34 @@
             data-bs-target="#navbarCollapse"
             aria-controls="navbarCollapse"
             aria-expanded="false"
-            aria-label="Toggle navigation"
+            aria-label="Abrir navegación"
           >
             <span class="navbar-toggler-icon"></span>
           </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav me-auto mb-2 mb-md-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link" href="index.html">Inicio</a>
               </li>
-              <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
               <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                <a class="nav-link active" aria-current="page" href="carrusel.html">Catálogo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkout.html">Carrito y Envío</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="dashboard.html">Facturas</a>
               </li>
             </ul>
-            <form class="d-flex" role="search">
+            <form class="d-flex" role="search" action="index.html">
               <input
                 class="form-control me-2"
                 type="search"
-                placeholder="Search"
-                aria-label="Search"
+                placeholder="Buscar libro..."
+                aria-label="Buscar libro"
               />
               <button class="btn btn-outline-success" type="submit">
-                Search
+                Buscar
               </button>
             </form>
           </div>
@@ -230,6 +236,7 @@
       </nav>
     </header>
     <main>
+      <!-- Carrusel principal con las 4 imágenes de alta resolución -->
       <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
         <div class="carousel-indicators">
           <button
@@ -238,100 +245,78 @@
             data-bs-slide-to="0"
             class="active"
             aria-current="true"
-            aria-label="Slide 1"
+            aria-label="Diapositiva 1"
           ></button>
           <button
             type="button"
             data-bs-target="#myCarousel"
             data-bs-slide-to="1"
-            aria-label="Slide 2"
+            aria-label="Diapositiva 2"
           ></button>
           <button
             type="button"
             data-bs-target="#myCarousel"
             data-bs-slide-to="2"
-            aria-label="Slide 3"
+            aria-label="Diapositiva 3"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#myCarousel"
+            data-bs-slide-to="3"
+            aria-label="Diapositiva 4"
           ></button>
         </div>
         <div class="carousel-inner">
           <div class="carousel-item active">
-            <svg
-              aria-hidden="true"
-              class="bd-placeholder-img"
-              height="100%"
-              preserveAspectRatio="xMidYMid slice"
-              width="100%"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
+            <img src="img/carrusel-1.jpg" alt="Paisaje del Continente" class="imagen-carrusel" />
             <div class="container">
               <div class="carousel-caption text-start">
-                <h1>Example headline.</h1>
+                <h1 class="titulo-witcher">La saga de Geralt de Rivia</h1>
                 <p class="opacity-75">
-                  Some representative placeholder content for the first slide of
-                  the carousel.
+                  Descubre las novelas originales de Andrzej Sapkowski en edición ilustrada.
                 </p>
                 <p>
-                  <a class="btn btn-lg btn-primary" href="#">Sign up today</a>
+                  <a class="btn btn-lg btn-primary" href="index.html#catalogo-witcher">Ver novelas</a>
                 </p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
-            <svg
-              aria-hidden="true"
-              class="bd-placeholder-img"
-              height="100%"
-              preserveAspectRatio="xMidYMid slice"
-              width="100%"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
+            <img src="img/carrusel-2.jpg" alt="Escuela del Lobo en combate" class="imagen-carrusel" />
             <div class="container">
               <div class="carousel-caption">
-                <h1>Another example headline.</h1>
+                <h1 class="titulo-witcher">Cómics y novelas gráficas</h1>
                 <p>
-                  Some representative placeholder content for the second slide
-                  of the carousel.
+                  Historias oscuras del universo de The Witcher publicadas por Norma Editorial.
                 </p>
-                <p><a class="btn btn-lg btn-primary" href="#">Learn more</a></p>
+                <p><a class="btn btn-lg btn-primary" href="index.html#catalogo-witcher">Explorar cómics</a></p>
               </div>
             </div>
           </div>
           <div class="carousel-item">
-            <svg
-              aria-hidden="true"
-              class="bd-placeholder-img"
-              height="100%"
-              preserveAspectRatio="xMidYMid slice"
-              width="100%"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
+            <img src="img/carrusel-3.jpg" alt="Torre en las montañas nevadas" class="imagen-carrusel" />
             <div class="container">
               <div class="carousel-caption text-end">
-                <h1>One more for good measure.</h1>
+                <h1 class="titulo-witcher">Envío rápido a todo el Continente</h1>
                 <p>
-                  Some representative placeholder content for the third slide of
-                  this carousel.
+                  Prepara tu pedido con seguimiento y factura descargable al instante.
                 </p>
                 <p>
-                  <a class="btn btn-lg btn-primary" href="#">Browse gallery</a>
+                  <a class="btn btn-lg btn-primary" href="checkout.html">Ir al carrito</a>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/carrusel-4.jpg" alt="Geralt desenfundando la espada de plata" class="imagen-carrusel" />
+            <div class="container">
+              <div class="carousel-caption">
+                <h1 class="titulo-witcher">Manual del Juego de Rol</h1>
+                <p>
+                  Crea tu propio brujo y vive aventuras en los Reinos del Norte.
+                </p>
+                <p>
+                  <a class="btn btn-lg btn-primary" href="checkout.html">Comprar manual</a>
                 </p>
               </div>
             </div>
@@ -344,7 +329,7 @@
           data-bs-slide="prev"
         >
           <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
+          <span class="visually-hidden">Anterior</span>
         </button>
         <button
           class="carousel-control-next"
@@ -353,220 +338,129 @@
           data-bs-slide="next"
         >
           <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
+          <span class="visually-hidden">Siguiente</span>
         </button>
       </div>
-      <!-- Marketing messaging and featurettes
-  ================================================== -->
-      <!-- Wrap the rest of the page in another container to center all the content. -->
+      <!-- Secciones destacadas debajo del carrusel -->
       <div class="container marketing">
-        <!-- Three columns of text below the carousel -->
         <div class="row">
           <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
+            <img
+              src="img/portada-ultimo-deseo.webp"
+              alt="El último deseo"
+              class="portada-cuadrada rounded-circle"
+            />
+            <h2 class="fw-normal mt-2">Novelas de Sapkowski</h2>
             <p>
-              Some representative placeholder content for the three columns of
-              text below the carousel. This is the first column.
+              El inicio de la leyenda del Lobo Blanco con relatos clásicos e inolvidables.
             </p>
             <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
+              <a class="btn btn-secondary" href="checkout.html">Comprar (19,95 €) &raquo;</a>
             </p>
           </div>
-          <!-- /.col-lg-4 -->
           <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
+            <img
+              src="img/portada-confin-del-mundo.jpg"
+              alt="El confín del mundo"
+              class="portada-cuadrada rounded-circle"
+            />
+            <h2 class="fw-normal mt-2">Cómics ilustrados</h2>
             <p>
-              Another exciting bit of representative placeholder content. This
-              time, we've moved on to the second column.
+              Relatos gráficos como El confín del mundo, La casa de las vidrieras y El brujo.
             </p>
             <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
+              <a class="btn btn-secondary" href="checkout.html">Desde 16,50 € &raquo;</a>
             </p>
           </div>
-          <!-- /.col-lg-4 -->
           <div class="col-lg-4">
-            <svg
-              aria-label="Placeholder"
-              class="bd-placeholder-img rounded-circle"
-              height="140"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="140"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-color)"
-              ></rect>
-            </svg>
-            <h2 class="fw-normal">Heading</h2>
+            <img
+              src="img/portada-juego-rol.jpg"
+              alt="Juego de rol The Witcher"
+              class="portada-cuadrada rounded-circle"
+            />
+            <h2 class="fw-normal mt-2">Manual de Rol</h2>
             <p>
-              And lastly this, the third column of representative placeholder
-              content.
+              Edición completa de Pondsmith &amp; Pondsmith para dirigir partidas en mesa.
             </p>
             <p>
-              <a class="btn btn-secondary" href="#">View details &raquo;</a>
+              <a class="btn btn-secondary" href="checkout.html">Comprar (39,95 €) &raquo;</a>
             </p>
           </div>
-          <!-- /.col-lg-4 -->
         </div>
-        <!-- /.row -->
-        <!-- START THE FEATURETTES -->
+        <!-- Fichas destacadas (Featurettes) -->
         <hr class="featurette-divider" />
         <div class="row featurette">
           <div class="col-md-7">
             <h2 class="featurette-heading fw-normal lh-1">
-              First featurette heading.
-              <span class="text-body-secondary">It’ll blow your mind.</span>
+              El último deseo.
+              <span class="text-body-secondary">El comienzo de la saga.</span>
             </h2>
             <p class="lead">
-              Some great placeholder content for the first featurette here.
-              Imagine some exciting prose here.
+              Geralt de Rivia recorre el Continente aceptando contratos contra monstruos mientras el destino entrelaza su camino con Yennefer y Ciri.
             </p>
           </div>
-          <div class="col-md-5">
-            <svg
-              aria-label="Placeholder: 500x500"
-              class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto"
-              height="500"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="500"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-bg)"
-              ></rect>
-              <text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em">
-                500x500
-              </text>
-            </svg>
+          <div class="col-md-5 text-center">
+            <img
+              src="img/portada-ultimo-deseo.webp"
+              alt="Portada de El último deseo"
+              class="portada-libro img-fluid mx-auto"
+            />
           </div>
         </div>
         <hr class="featurette-divider" />
         <div class="row featurette">
           <div class="col-md-7 order-md-2">
             <h2 class="featurette-heading fw-normal lh-1">
-              Oh yeah, it’s that good.
-              <span class="text-body-secondary">See for yourself.</span>
+              Recuerdos evanescentes y La casa de las vidrieras.
+              <span class="text-body-secondary">Novela gráfica.</span>
             </h2>
             <p class="lead">
-              Another featurette? Of course. More placeholder content here to
-              give you an idea of how this layout would work with some actual
-              real-world content in place.
+              Dos historias autoconclusivas con un arte oscuro y detallado que expanden los contratos de Geralt más allá de las novelas principales.
             </p>
           </div>
-          <div class="col-md-5 order-md-1">
-            <svg
-              aria-label="Placeholder: 500x500"
-              class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto"
-              height="500"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="500"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-bg)"
-              ></rect>
-              <text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em">
-                500x500
-              </text>
-            </svg>
+          <div class="col-md-5 order-md-1 text-center">
+            <img
+              src="img/portada-recuerdos-evanescentes.jpg"
+              alt="Portada de Recuerdos evanescentes"
+              class="portada-libro img-fluid mx-auto"
+            />
           </div>
         </div>
         <hr class="featurette-divider" />
         <div class="row featurette">
           <div class="col-md-7">
             <h2 class="featurette-heading fw-normal lh-1">
-              And lastly, this one.
-              <span class="text-body-secondary">Checkmate.</span>
+              El brujo y El confín del mundo.
+              <span class="text-body-secondary">Adaptaciones fieles.</span>
             </h2>
             <p class="lead">
-              And yes, this is the last block of representative placeholder
-              content. Again, not really intended to be actually read, simply
-              here to give you a better view of what this would look like with
-              some actual content. Your content.
+              Los primeros relatos de Andrzej Sapkowski adaptados al cómic con ilustraciones a todo color y edición en tapa dura.
             </p>
           </div>
-          <div class="col-md-5">
-            <svg
-              aria-label="Placeholder: 500x500"
-              class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto"
-              height="500"
-              preserveAspectRatio="xMidYMid slice"
-              role="img"
-              width="500"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <title>Placeholder</title>
-              <rect
-                width="100%"
-                height="100%"
-                fill="var(--bs-secondary-bg)"
-              ></rect>
-              <text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em">
-                500x500
-              </text>
-            </svg>
+          <div class="col-md-5 text-center">
+            <img
+              src="img/portada-el-brujo.jpg"
+              alt="Portada de El brujo"
+              class="portada-libro img-fluid mx-auto"
+            />
           </div>
         </div>
         <hr class="featurette-divider" />
-        <!-- /END THE FEATURETTES -->
       </div>
-      <!-- /.container -->
-      <!-- FOOTER -->
+      <!-- Pie de página -->
       <footer class="container">
-        <p class="float-end"><a href="#">Back to top</a></p>
+        <p class="float-end"><a href="#">Volver arriba</a></p>
         <p>
-          &copy; 2017–2026 Company, Inc. &middot;
-          <a href="#">Privacy</a> &middot; <a href="#">Terms</a>
+          &copy; 2026 Librería The Witcher &middot;
+          <a href="index.html">Inicio</a> &middot;
+          <a href="checkout.html">Carrito</a> &middot;
+          <a href="dashboard.html">Facturas</a>
         </p>
       </footer>
     </main>
     <script
-      src="../assets/dist/js/bootstrap.bundle.min.js"
-      class="astro-vvvwv3sm"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
     ></script>
   </body>
 </html>

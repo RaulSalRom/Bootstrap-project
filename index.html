@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="en" data-bs-theme="auto">
+<html lang="es" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="" />
+    <meta name="description" content="Tienda de libros de The Witcher" />
     <meta
       name="author"
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.18.2" />
-    <title>Product example · Bootstrap v5.3</title>
-    <link
-      rel="canonical"
-      href="https://getbootstrap.com/docs/5.3/examples/product/"
-    />
+    <title>Librería The Witcher · Inicio</title>
     <script src="color-modes.js"></script>
     <link href="bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="product.css" rel="stylesheet" />
+    <!-- Hoja de estilos personalizada para la rúbrica de DIWEB -->
+    <link href="css/estilos.css" rel="stylesheet" />
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -216,16 +214,18 @@
         ></path>
       </symbol>
     </svg>
+    <!-- Barra de navegación principal compartida entre las plantillas -->
     <nav
       class="navbar navbar-expand-md bg-dark sticky-top border-bottom"
       data-bs-theme="dark"
     >
       <div class="container">
-        <a class="navbar-brand d-md-none" href="#">
-          <svg class="bi" width="24" height="24" aria-hidden="true">
-            <use xlink:href="#aperture"></use>
-          </svg>
-          Aperture
+        <a class="navbar-brand d-md-none" href="index.html">
+          <img
+            src="img/logo-witcher.png"
+            alt="The Witcher"
+            class="logo-marca"
+          />
         </a>
         <button
           class="navbar-toggler"
@@ -233,7 +233,7 @@
           data-bs-toggle="offcanvas"
           data-bs-target="#offcanvas"
           aria-controls="offcanvas"
-          aria-label="Toggle navigation"
+          aria-label="Abrir menú de navegación"
         >
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -244,35 +244,42 @@
           aria-labelledby="offcanvasLabel"
         >
           <div class="offcanvas-header">
-            <h5 class="offcanvas-title" id="offcanvasLabel">Aperture</h5>
+            <h5 class="offcanvas-title" id="offcanvasLabel">The Witcher</h5>
             <button
               type="button"
               class="btn-close"
               data-bs-dismiss="offcanvas"
-              aria-label="Close"
+              aria-label="Cerrar"
             ></button>
           </div>
           <div class="offcanvas-body">
-            <ul class="navbar-nav flex-grow-1 justify-content-between">
+            <ul class="navbar-nav flex-grow-1 justify-content-between align-items-md-center">
               <li class="nav-item">
-                <a class="nav-link" href="#" aria-label="Aperture">
-                  <svg class="bi" width="24" height="24" aria-hidden="true">
-                    <use xlink:href="#aperture"></use>
-                  </svg>
+                <a class="nav-link" href="index.html" aria-label="Inicio">
+                  <img
+                    src="img/logo-witcher.png"
+                    alt="Logo The Witcher"
+                    class="logo-marca"
+                  />
                 </a>
               </li>
-              <li class="nav-item"><a class="nav-link" href="#">Tour</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Product</a></li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Features</a>
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="#">Enterprise</a>
+                <a class="nav-link" href="carrusel.html">Catálogo</a>
               </li>
-              <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
-              <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
               <li class="nav-item">
-                <a class="nav-link" href="#" aria-label="Cart">
+                <a class="nav-link" href="#catalogo-witcher">Libros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkout.html">Carrito y Envío</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="dashboard.html">Facturas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="checkout.html" aria-label="Carrito">
                   <svg class="bi" width="24" height="24" aria-hidden="true">
                     <use xlink:href="#cart"></use>
                   </svg>
@@ -284,23 +291,24 @@
       </div>
     </nav>
     <main>
+      <!-- Cabecera principal (Hero) de la librería -->
       <div
         class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-body-tertiary"
       >
         <div class="col-md-6 p-lg-5 mx-auto my-5">
-          <h1 class="display-3 fw-bold">Designed for engineers</h1>
+          <h1 class="display-3 fw-bold titulo-witcher">Librería The Witcher</h1>
           <h3 class="fw-normal text-body-secondary mb-3">
-            Build anything you want with Aperture
+            Novelas, cómics y manuales del Continente
           </h3>
           <div class="d-flex gap-3 justify-content-center lead fw-normal">
-            <a class="icon-link" href="#">
-              Learn more
+            <a class="icon-link" href="carrusel.html">
+              Ver carrusel
               <svg class="bi" aria-hidden="true">
                 <use xlink:href="#chevron-right"></use>
               </svg>
             </a>
-            <a class="icon-link" href="#">
-              Buy
+            <a class="icon-link" href="checkout.html">
+              Ir al carrito
               <svg class="bi" aria-hidden="true">
                 <use xlink:href="#chevron-right"></use>
               </svg>
@@ -312,246 +320,147 @@
           class="product-device product-device-2 shadow-sm d-none d-md-block"
         ></div>
       </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="text-bg-dark me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
+      <!-- Contenedor principal de libros destacados -->
+      <div id="catalogo-witcher" class="mx-auto">
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+          <div
+            class="text-bg-dark me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 py-3">
+              <h2 class="display-5">El último deseo</h2>
+              <p class="lead">Andrzej Sapkowski · 19,95 €</p>
+              <a class="btn btn-outline-light btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-ultimo-deseo.webp"
+                alt="Portada de El último deseo"
+                class="portada-libro"
+              />
+            </div>
           </div>
           <div
-            class="bg-body-tertiary shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">Juego de rol</h2>
+              <p class="lead">Pondsmith &amp; Pondsmith · 39,95 €</p>
+              <a class="btn btn-outline-primary btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-juego-rol.jpg"
+                alt="Portada de The Witcher Juego de rol"
+                class="portada-libro"
+              />
+            </div>
+          </div>
         </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+          <div
+            class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">El confín del mundo</h2>
+              <p class="lead">Cómic · 16,50 €</p>
+              <a class="btn btn-outline-primary btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-confin-del-mundo.jpg"
+                alt="Portada de El confín del mundo"
+                class="portada-libro"
+              />
+            </div>
           </div>
           <div
-            class="bg-dark shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
+            class="text-bg-primary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 py-3">
+              <h2 class="display-5">Recuerdos evanescentes</h2>
+              <p class="lead">Cómic · 17,95 €</p>
+              <a class="btn btn-outline-light btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-recuerdos-evanescentes.jpg"
+                alt="Portada de Recuerdos evanescentes"
+                class="portada-libro"
+              />
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
+        <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+          <div
+            class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 p-3">
+              <h2 class="display-5">La casa de las vidrieras</h2>
+              <p class="lead">Norma Editorial · 18,50 €</p>
+              <a class="btn btn-outline-primary btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-casa-vidrieras.jpg"
+                alt="Portada de La casa de las vidrieras"
+                class="portada-libro"
+              />
+            </div>
           </div>
           <div
-            class="bg-dark shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
-        </div>
-        <div
-          class="text-bg-primary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
+            class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden caja-libro"
+          >
+            <div class="my-3 py-3">
+              <h2 class="display-5">El brujo</h2>
+              <p class="lead">Edición ilustrada · 16,95 €</p>
+              <a class="btn btn-outline-primary btn-sm" href="checkout.html">Comprar</a>
+            </div>
+            <div class="pb-4">
+              <img
+                src="img/portada-el-brujo.jpg"
+                alt="Portada de El brujo"
+                class="portada-libro"
+              />
+            </div>
           </div>
-          <div
-            class="bg-body-tertiary shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
-        </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
-          <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
-        </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
-          <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
-        </div>
-      </div>
-      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 p-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
-          <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
-        </div>
-        <div
-          class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden"
-        >
-          <div class="my-3 py-3">
-            <h2 class="display-5">Another headline</h2>
-            <p class="lead">And an even wittier subheading.</p>
-          </div>
-          <div
-            class="bg-body shadow-sm mx-auto"
-            style="width: 80%; height: 300px; border-radius: 21px 21px 0 0"
-          ></div>
         </div>
       </div>
     </main>
+    <!-- Pie de página con enlaces internos -->
     <footer class="container py-5">
       <div class="row">
         <div class="col-12 col-md">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="24"
-            height="24"
-            fill="none"
-            stroke="currentColor"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            class="d-block mb-2"
-            role="img"
-            viewBox="0 0 24 24"
-          >
-            <title>Product</title>
-            <circle cx="12" cy="12" r="10"></circle>
-            <path
-              d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83m13.79-4l-5.74 9.94"
-            ></path>
-          </svg>
+          <img
+            src="img/logo-witcher.png"
+            alt="Logo The Witcher"
+            class="logo-marca mb-2"
+          />
           <small class="d-block mb-3 text-body-secondary"
-            >&copy; 2017–2026</small
+            >&copy; 2026 Librería The Witcher</small
           >
         </div>
         <div class="col-6 col-md">
-          <h5>Features</h5>
+          <h5>Navegación</h5>
           <ul class="list-unstyled">
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Cool stuff</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Random feature</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Team feature</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Stuff for developers</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Another one</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Last time</a
-              >
-            </li>
+            <li><a class="link-secondary text-decoration-none" href="index.html">Inicio</a></li>
+            <li><a class="link-secondary text-decoration-none" href="carrusel.html">Catálogo</a></li>
+            <li><a class="link-secondary text-decoration-none" href="checkout.html">Carrito y Envío</a></li>
+            <li><a class="link-secondary text-decoration-none" href="dashboard.html">Facturas</a></li>
           </ul>
         </div>
         <div class="col-6 col-md">
-          <h5>Resources</h5>
+          <h5>Colecciones</h5>
           <ul class="list-unstyled">
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Resource name</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Resource</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Another resource</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Final resource</a
-              >
-            </li>
-          </ul>
-        </div>
-        <div class="col-6 col-md">
-          <h5>Resources</h5>
-          <ul class="list-unstyled">
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Business</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Education</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Government</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#">Gaming</a>
-            </li>
-          </ul>
-        </div>
-        <div class="col-6 col-md">
-          <h5>About</h5>
-          <ul class="list-unstyled">
-            <li>
-              <a class="link-secondary text-decoration-none" href="#">Team</a>
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Locations</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#"
-                >Privacy</a
-              >
-            </li>
-            <li>
-              <a class="link-secondary text-decoration-none" href="#">Terms</a>
-            </li>
+            <li><a class="link-secondary text-decoration-none" href="#catalogo-witcher">Novelas</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#catalogo-witcher">Cómics</a></li>
+            <li><a class="link-secondary text-decoration-none" href="#catalogo-witcher">Manual de Rol</a></li>
           </ul>
         </div>
       </div>
     </footer>
     <script
-      src="../assets/dist/js/bootstrap.bundle.min.js"
-      class="astro-vvvwv3sm"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
     ></script>
   </body>
 </html>

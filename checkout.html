@@ -1,23 +1,21 @@
 <!doctype html>
-<html lang="en" data-bs-theme="auto">
+<html lang="es" data-bs-theme="auto">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="" />
+    <meta name="description" content="Carrito y envío de Librería The Witcher" />
     <meta
       name="author"
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.18.2" />
-    <title>Checkout example · Bootstrap v5.3</title>
-    <link
-      rel="canonical"
-      href="https://getbootstrap.com/docs/5.3/examples/checkout/"
-    />
+    <title>Librería The Witcher · Carrito y Envío</title>
     <script src="color-modes.js"></script>
     <link href="bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="checkout.css" rel="stylesheet" />
+    <!-- Hoja de estilos personalizada para la rúbrica de DIWEB -->
+    <link href="css/estilos.css" rel="stylesheet" />
     <style>
       .bd-placeholder-img {
         font-size: 1.125rem;
@@ -189,62 +187,74 @@
         </li>
       </ul>
     </div>
+    <!-- Barra de navegación mínima para volver al resto de páginas -->
+    <nav class="navbar navbar-expand-md bg-dark border-bottom" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="img/logo-witcher.png" alt="Logo The Witcher" class="logo-marca" />
+        </a>
+        <div class="navbar-nav flex-row gap-3">
+          <a class="nav-link" href="index.html">Inicio</a>
+          <a class="nav-link" href="carrusel.html">Catálogo</a>
+          <a class="nav-link active" aria-current="page" href="checkout.html">Carrito y Envío</a>
+          <a class="nav-link" href="dashboard.html">Facturas</a>
+        </div>
+      </div>
+    </nav>
     <div class="container">
       <main>
         <div class="py-5 text-center">
           <img
-            class="d-block mx-auto mb-4"
-            src="../assets/brand/bootstrap-logo.svg"
-            alt=""
-            width="72"
-            height="57"
+            class="d-block mx-auto mb-4 logo-marca"
+            src="img/logo-witcher.png"
+            alt="Librería The Witcher"
+            style="height: 54px"
           />
-          <h1 class="h2">Checkout form</h1>
+          <h1 class="h2 titulo-witcher">Finalizar compra y envío</h1>
           <p class="lead">
-            Below is an example form built entirely with Bootstrap’s form
-            controls. Each required form group has a validation state that can
-            be triggered by attempting to submit the form without completing it.
+            Revisa tu pedido de libros de The Witcher y completa los datos de envío y pago.
           </p>
         </div>
         <div class="row g-5">
+          <!-- Resumen del carrito -->
           <div class="col-md-5 col-lg-4 order-md-last">
             <h4 class="d-flex justify-content-between align-items-center mb-3">
-              <span class="text-primary">Your cart</span>
+              <span class="text-primary">Tu carrito</span>
               <span class="badge bg-primary rounded-pill">3</span>
             </h4>
             <ul class="list-group mb-3">
               <li class="list-group-item d-flex justify-content-between lh-sm">
                 <div>
-                  <h6 class="my-0">Product name</h6>
-                  <small class="text-body-secondary">Brief description</small>
+                  <h6 class="my-0">El último deseo</h6>
+                  <small class="text-body-secondary">Andrzej Sapkowski · Tapa blanda</small>
                 </div>
-                <span class="text-body-secondary">$12</span>
+                <span class="text-body-secondary">19,95 €</span>
               </li>
               <li class="list-group-item d-flex justify-content-between lh-sm">
                 <div>
-                  <h6 class="my-0">Second product</h6>
-                  <small class="text-body-secondary">Brief description</small>
+                  <h6 class="my-0">El confín del mundo</h6>
+                  <small class="text-body-secondary">Cómic · Edición ilustrada</small>
                 </div>
-                <span class="text-body-secondary">$8</span>
+                <span class="text-body-secondary">16,50 €</span>
               </li>
               <li class="list-group-item d-flex justify-content-between lh-sm">
                 <div>
-                  <h6 class="my-0">Third item</h6>
-                  <small class="text-body-secondary">Brief description</small>
+                  <h6 class="my-0">La casa de las vidrieras</h6>
+                  <small class="text-body-secondary">Norma Editorial · Tapa dura</small>
                 </div>
-                <span class="text-body-secondary">$5</span>
+                <span class="text-body-secondary">18,50 €</span>
               </li>
               <li
                 class="list-group-item d-flex justify-content-between bg-body-tertiary"
               >
                 <div class="text-success">
-                  <h6 class="my-0">Promo code</h6>
-                  <small>EXAMPLECODE</small>
+                  <h6 class="my-0">Código promocional</h6>
+                  <small>BRUJO5</small>
                 </div>
-                <span class="text-success">−$5</span>
+                <span class="text-success">−5,00 €</span>
               </li>
               <li class="list-group-item d-flex justify-content-between">
-                <span>Total (USD)</span> <strong>$20</strong>
+                <span>Total (EUR)</span> <strong>49,95 €</strong>
               </li>
             </ul>
             <form class="card p-2">
@@ -252,130 +262,135 @@
                 <input
                   type="text"
                   class="form-control"
-                  placeholder="Promo code"
+                  placeholder="Código promocional"
                 />
-                <button type="submit" class="btn btn-secondary">Redeem</button>
+                <button type="submit" class="btn btn-secondary">Canjear</button>
               </div>
             </form>
           </div>
-          <div class="col-md-7 col-lg-8">
-            <h4 class="mb-3">Billing address</h4>
+          <!-- Formulario de envío y facturación -->
+          <div class="col-md-7 col-lg-8" id="envio">
+            <h4 class="mb-3">Dirección de envío y facturación</h4>
             <form class="needs-validation" novalidate>
               <div class="row g-3">
                 <div class="col-sm-6">
-                  <label for="firstName" class="form-label">First name</label>
+                  <label for="firstName" class="form-label">Nombre</label>
                   <input
                     type="text"
                     class="form-control"
                     id="firstName"
-                    placeholder=""
+                    placeholder="Geralt"
                     value=""
                     required
                   />
                   <div class="invalid-feedback">
-                    Valid first name is required.
+                    Introduce un nombre válido.
                   </div>
                 </div>
                 <div class="col-sm-6">
-                  <label for="lastName" class="form-label">Last name</label>
+                  <label for="lastName" class="form-label">Apellidos</label>
                   <input
                     type="text"
                     class="form-control"
                     id="lastName"
-                    placeholder=""
+                    placeholder="De Rivia"
                     value=""
                     required
                   />
                   <div class="invalid-feedback">
-                    Valid last name is required.
+                    Introduce unos apellidos válidos.
                   </div>
                 </div>
                 <div class="col-12">
-                  <label for="username" class="form-label">Username</label>
+                  <label for="username" class="form-label">Usuario</label>
                   <div class="input-group has-validation">
                     <span class="input-group-text">@</span>
                     <input
                       type="text"
                       class="form-control"
                       id="username"
-                      placeholder="Username"
+                      placeholder="loboblanco"
                       required
                     />
                     <div class="invalid-feedback">
-                      Your username is required.
+                      El nombre de usuario es obligatorio.
                     </div>
                   </div>
                 </div>
                 <div class="col-12">
                   <label for="email" class="form-label"
-                    >Email
-                    <span class="text-body-secondary">(Optional)</span></label
+                    >Correo electrónico
+                    <span class="text-body-secondary">(Opcional)</span></label
                   >
                   <input
                     type="email"
                     class="form-control"
                     id="email"
-                    placeholder="you@example.com"
+                    placeholder="geralt@kaermorhen.com"
                   />
                   <div class="invalid-feedback">
-                    Please enter a valid email address for shipping updates.
+                    Introduce un correo válido para recibir el seguimiento del envío.
                   </div>
                 </div>
                 <div class="col-12">
-                  <label for="address" class="form-label">Address</label>
+                  <label for="address" class="form-label">Dirección</label>
                   <input
                     type="text"
                     class="form-control"
                     id="address"
-                    placeholder="1234 Main St"
+                    placeholder="Calle de la Plata, 12"
                     required
                   />
                   <div class="invalid-feedback">
-                    Please enter your shipping address.
+                    Introduce tu dirección de envío.
                   </div>
                 </div>
                 <div class="col-12">
                   <label for="address2" class="form-label"
-                    >Address 2
-                    <span class="text-body-secondary">(Optional)</span></label
+                    >Piso o puerta
+                    <span class="text-body-secondary">(Opcional)</span></label
                   >
                   <input
                     type="text"
                     class="form-control"
                     id="address2"
-                    placeholder="Apartment or suite"
+                    placeholder="2º B"
                   />
                 </div>
                 <div class="col-md-5">
-                  <label for="country" class="form-label">Country</label>
+                  <label for="country" class="form-label">País</label>
                   <select class="form-select" id="country" required>
-                    <option value="">Choose...</option>
-                    <option>United States</option>
+                    <option value="">Elegir...</option>
+                    <option>España</option>
+                    <option>Portugal</option>
                   </select>
                   <div class="invalid-feedback">
-                    Please select a valid country.
+                    Selecciona un país válido.
                   </div>
                 </div>
                 <div class="col-md-4">
-                  <label for="state" class="form-label">State</label>
+                  <label for="state" class="form-label">Provincia</label>
                   <select class="form-select" id="state" required>
-                    <option value="">Choose...</option>
-                    <option>California</option>
+                    <option value="">Elegir...</option>
+                    <option>Madrid</option>
+                    <option>Barcelona</option>
+                    <option>Sevilla</option>
+                    <option>Valencia</option>
                   </select>
                   <div class="invalid-feedback">
-                    Please provide a valid state.
+                    Selecciona una provincia válida.
                   </div>
                 </div>
                 <div class="col-md-3">
-                  <label for="zip" class="form-label">Zip</label>
+                  <label for="zip" class="form-label">Código postal</label>
                   <input
                     type="text"
                     class="form-control"
                     id="zip"
-                    placeholder=""
+                    placeholder="28001"
                     required
                   />
-                  <div class="invalid-feedback">Zip code required.</div>
+                  <div class="invalid-feedback">El código postal es obligatorio.</div>
                 </div>
               </div>
               <hr class="my-4" />
@@ -386,7 +401,7 @@
                   id="same-address"
                 />
                 <label class="form-check-label" for="same-address"
-                  >Shipping address is the same as my billing address</label
+                  >La dirección de envío coincide con la de facturación</label
                 >
               </div>
               <div class="form-check">
@@ -396,11 +411,11 @@
                   id="save-info"
                 />
                 <label class="form-check-label" for="save-info"
-                  >Save this information for next time</label
+                  >Guardar estos datos para el próximo pedido</label
                 >
               </div>
               <hr class="my-4" />
-              <h4 class="mb-3">Payment</h4>
+              <h4 class="mb-3">Método de pago</h4>
               <div class="my-3">
                 <div class="form-check">
                   <input
@@ -412,7 +427,7 @@
                     required
                   />
                   <label class="form-check-label" for="credit"
-                    >Credit card</label
+                    >Tarjeta de crédito</label
                   >
                 </div>
                 <div class="form-check">
@@ -423,7 +438,7 @@
                     class="form-check-input"
                     required
                   />
-                  <label class="form-check-label" for="debit">Debit card</label>
+                  <label class="form-check-label" for="debit">Tarjeta de débito</label>
                 </div>
                 <div class="form-check">
                   <input
@@ -438,7 +453,7 @@
               </div>
               <div class="row gy-3">
                 <div class="col-md-6">
-                  <label for="cc-name" class="form-label">Name on card</label>
+                  <label for="cc-name" class="form-label">Titular de la tarjeta</label>
                   <input
                     type="text"
                     class="form-control"
@@ -447,13 +462,13 @@
                     required
                   />
                   <small class="text-body-secondary"
-                    >Full name as displayed on card</small
+                    >Nombre completo tal como figura en la tarjeta</small
                   >
-                  <div class="invalid-feedback">Name on card is required</div>
+                  <div class="invalid-feedback">El titular es obligatorio</div>
                 </div>
                 <div class="col-md-6">
                   <label for="cc-number" class="form-label"
-                    >Credit card number</label
+                    >Número de tarjeta</label
                   >
                   <input
                     type="text"
@@ -463,21 +478,21 @@
                     required
                   />
                   <div class="invalid-feedback">
-                    Credit card number is required
+                    El número de tarjeta es obligatorio
                   </div>
                 </div>
                 <div class="col-md-3">
                   <label for="cc-expiration" class="form-label"
-                    >Expiration</label
+                    >Caducidad</label
                   >
                   <input
                     type="text"
                     class="form-control"
                     id="cc-expiration"
-                    placeholder=""
+                    placeholder="MM/AA"
                     required
                   />
-                  <div class="invalid-feedback">Expiration date required</div>
+                  <div class="invalid-feedback">Fecha de caducidad obligatoria</div>
                 </div>
                 <div class="col-md-3">
                   <label for="cc-cvv" class="form-label">CVV</label>
@@ -488,29 +503,29 @@
                     placeholder=""
                     required
                   />
-                  <div class="invalid-feedback">Security code required</div>
+                  <div class="invalid-feedback">Código de seguridad obligatorio</div>
                 </div>
               </div>
               <hr class="my-4" />
               <button class="w-100 btn btn-primary btn-lg" type="submit">
-                Continue to checkout
+                Confirmar pedido
               </button>
             </form>
           </div>
         </div>
       </main>
       <footer class="my-5 pt-5 text-body-secondary text-center">
-        <p class="mb-1">&copy; 2017–2026 Company Name</p>
+        <p class="mb-1">&copy; 2026 Librería The Witcher</p>
         <ul class="list-inline">
-          <li class="list-inline-item"><a href="#">Privacy</a></li>
-          <li class="list-inline-item"><a href="#">Terms</a></li>
-          <li class="list-inline-item"><a href="#">Support</a></li>
+          <li class="list-inline-item"><a href="index.html">Inicio</a></li>
+          <li class="list-inline-item"><a href="carrusel.html">Catálogo</a></li>
+          <li class="list-inline-item"><a href="dashboard.html">Facturas</a></li>
         </ul>
       </footer>
     </div>
     <script
-      src="../assets/dist/js/bootstrap.bundle.min.js"
-      class="astro-vvvwv3sm"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
     ></script>
     <script src="checkout.js" class="astro-vvvwv3sm"></script>
   </body>
